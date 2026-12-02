@@ -32,3 +32,17 @@
   font-size: 56px;
   font-weight: normal;
 }
+.figs-equation {
+  position: absolute;
+  top: 125px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 40px;
+}
+.figs-equation .katex-display {
+  margin: 0;
+}
+.figs-body.figs-below-eq {
+  top: 265px;
+}
