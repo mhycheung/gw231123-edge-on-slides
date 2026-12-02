@@ -1,4 +1,4 @@
-# GW231123 is quite edge-on, and it's a little strange
+# GW231123 is so edge-on that it is a little strange
 
 Slides for a talk at the CCA/Columbia/Princeton group meeting, 3 December 2026, by Mark Ho-Yeuk Cheung.
 
